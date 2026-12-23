@@ -1,0 +1,16 @@
+# LIYON AI — Project Guide (AGENTS.md)
+- **App Name:** LIYON
+- **Developer:** Shubham Revatkar
+- **Package:** `com.shubhamrevatkar.liyon`
+- **Core Stack:** Kotlin + Jetpack Compose + Gemini Live WebSocket API (Voice: `Charon`)
+- **Key Files:**
+  - `app/src/main/java/com/shubhamrevatkar/liyon/MainActivity.kt` — UI (Glossy Orb Home + Dark Navy Settings) & Tool dispatcher
+  - `app/src/main/java/com/shubhamrevatkar/liyon/LiveSession.kt` — Gemini Live WebSocket + function/tool calling
+  - `app/src/main/java/com/shubhamrevatkar/liyon/AudioIO.kt` — `VOICE_COMMUNICATION` mic/speaker + `AcousticEchoCanceler`
+  - `app/src/main/java/com/shubhamrevatkar/liyon/Tools.kt` — `set_torch`, `get_time`, `get_battery`, `open_app`, `set_volume`, `play_youtube`, `whatsapp_message`
+  - `app/src/main/java/com/shubhamrevatkar/liyon/MemoryStore.kt` — Layer-1 persistent `memory.json` (`remember`, `forget`, `list_memories`)
+  - `app/src/main/java/com/shubhamrevatkar/liyon/Prefs.kt` — Name, Voice (`Charon`), Live Model, Masked API Key
+  - `app/src/main/java/com/shubhamrevatkar/liyon/LiyonAccessibilityService.kt` — YouTube top-video play + WhatsApp Send auto-tap
+- **Build Command:** `./gradlew assembleDebug`
+- **APK Output:** `app/build/outputs/apk/debug/app-debug.apk`
+- **Safety Rule:** Never hardcode or commit your Gemini API key; enter it inside Settings -> API KEY.
